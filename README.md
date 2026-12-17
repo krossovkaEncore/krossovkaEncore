@@ -7,7 +7,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-55B8F2?style=flat-square&logo=telegram&logoColor=white)](https://t.me/I_Myhich)
 [![Email](https://img.shields.io/badge/Email-151B26?style=flat-square&logo=gmail&logoColor=83D9FF)](mailto:krossovka160609@gmail.com)
 
-# [![Portfolio](https://img.shields.io/badge/Portfolio-151B26?style=flat-square&logo=vercel&logoColor=83D9FF)](https://krossovkaencore.github.io/Portfolio/)
+ <!-- [![Portfolio](https://img.shields.io/badge/Portfolio-151B26?style=flat-square&logo=vercel&logoColor=83D9FF)](https://krossovkaencore.github.io/Portfolio/) -->
 
 </div>
 
