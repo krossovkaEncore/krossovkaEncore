@@ -102,15 +102,14 @@ Learning about information security, systems and cybersecurity fundamentals.
   <sub>Always exploring something new.</sub>
 </p>
 
----
-
+<!--
 <h2 align="center">✦ FEATURED PROJECT ✦</h2>
 
 <table align="center">
 <tr>
 <td width="100%">
 
-<h3 align="center">🤖 JARVIS — Personal AI Assistant</h3>
+<h3 align="center">🤖 JARVIS — Personal AI Assista</h3>
 
 <p align="center">
 A personal AI assistant inspired by the concept of an intelligent digital companion.
@@ -133,14 +132,14 @@ A personal AI assistant inspired by the concept of an intelligent digital compan
 </p>
 
 <p align="center">
-  <!-- Add your JARVIS repository URL when available -->
+  <!-- Add your JARVIS repository URL when available 
   <img src="https://img.shields.io/badge/PROJECT-IN%20PROGRESS-55B8F2?style=for-the-badge&logo=github&logoColor=white" alt="Project in progress"/>
 </p>
 
 </td>
 </tr>
 </table>
-
+-->
 ---
 
 <h2 align="center">✦ GITHUB OVERVIEW ✦</h2>
