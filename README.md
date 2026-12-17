@@ -147,17 +147,10 @@ A personal AI assistant inspired by the concept of an intelligent digital compan
 <h2 align="center">✦ GITHUB OVERVIEW ✦</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=krossovkaEncore&show_icons=true&hide_border=true&bg_color=0B0E14&title_color=83D9FF&icon_color=55B8F2&text_color=E5EDF5" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krossovkaEncore&layout=compact&langs_count=8&hide_border=true&bg_color=0B0E14&title_color=83D9FF&text_color=E5EDF5" alt="Most used languages"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=krossovkaEncore&show_icons=true&hide_border=true&bg_color=0B0E14&title_color=83D9FF&icon_color=55B8F2&text_color=E5EDF5" alt="GitHub statistics"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krossovkaEncore&layout=compact&langs_count=8&hide_border=true&bg_color=0B0E14&title_color=83D9FF&text_color=E5EDF5" alt="Most used languages"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=krossovkaEncore&theme=tokyonight&hide_border=true&background=0B0E14&ring=55B8F2&fire=A66B85&currStreakLabel=83D9FF" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krossovkaEncore&bg_color=0B0E14&color=83D9FF&line=55B8F2&point=A66B85&hide_border=true" width="100%" alt="GitHub activity graph"/>
-</p>
 
 ---
 
