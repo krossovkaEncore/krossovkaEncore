@@ -16,8 +16,6 @@
 
 <div align="center">
 
-<img src="assets/sleepy-astra.gif" width="600" alt="Sleepy Astra"/>
-
 </div>
 
 <p align="center">
@@ -159,8 +157,6 @@ A personal AI assistant inspired by the concept of an intelligent digital compan
 ### Thanks for visiting!
 
 *Keep learning. Keep building. Stay curious.*
-
-<img src="assets/astra-footer.png" width="180" alt="Astra"/>
 
 **F1zz © 2026**
 
